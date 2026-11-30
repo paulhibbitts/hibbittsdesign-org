@@ -532,6 +532,8 @@ a{color:inherit;}
   padding:10px;
 }
 .picker h2{padding:28px 28px 8px; font-size:1.8rem;}
+/* the line below the picker's rows, for the "bigger picture" links */
+.picker-foot{margin:0; padding:20px 28px 24px; border-top:1px solid rgba(0,0,0,.06); font-size:var(--text-min); color:var(--ink-soft); line-height:1.6;}
 .prow{
   display:grid;
   grid-template-columns:1fr auto;
