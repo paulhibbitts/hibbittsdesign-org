@@ -190,7 +190,7 @@ a{color:inherit;}
   max-width:56ch;
 }
 /* the hero's two first-step buttons, between the lede and the jump links */
-.hero-ctas{margin:30px 0 0; display:flex; flex-wrap:wrap; gap:14px 18px;}   /* side by side, wrapping on narrow screens */
+.hero-ctas{margin:30px 0 0; display:flex; flex-wrap:wrap; gap:16px 44px;}   /* side by side, wrapping on narrow screens */
 /* the home page's hero (the one with the buttons) is a little tighter than other pages', so the buttons and
    their captions sit above the fold on a typical laptop screen (about 1280 x 650 inside the browser) */
 .hero:has(.hero-ctas){padding-top:44px;}
