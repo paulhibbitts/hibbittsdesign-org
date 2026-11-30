@@ -166,7 +166,7 @@
        5. PROJECT CARDS (x6)   — Docsify-This, Starter Kits,
                                  Open Publishing Space, Open Course Space (the free Grav projects),
                                  then Helios Open Reader, Helios Course Hub (their Grav Premium
-                                 Helios step ups), (Free Converters)
+                                 Helios step ups), (Free Site Tools)
        7. FOOTER               — byline + links
      Search for the "====" banners below to jump to any section. Styling lives
      in assets/styles.css and shouldn't need to change when only editing text.
@@ -332,12 +332,20 @@ Turn any Markdown file into a
       <a class="a tk" href="#docsify-starter-kits">Docsify Starter Kits</a>
     </div>
     <div class="prow">
+      <p class="q"><strong>I want to start a guide, textbook or course</strong> and have it laid out for me, with nothing to set up.</p>
+      <a class="a tk" href="https://docsify-site-creator.hibbittsdesign.org/" target="_blank" rel="noopener">Docsify Site Creator</a>
+    </div>
+    <div class="prow">
       <p class="q"><strong>I'm publishing an open textbook or other long-form OER (open educational resource)</strong> and want a web-first reader experience, with a full admin panel, no database required.</p>
       <a class="a am" href="#open-guides">Grav Open Guides &amp; Books</a>
     </div>
     <div class="prow">
       <p class="q"><strong>I'm building a single or multiple course site</strong> and want a modern course home for my students, or Markdown content to embed in my LMS, with a full admin panel, no database required.</p>
       <a class="a am" href="#course-sites">Grav Course Sites</a>
+    </div>
+    <div class="prow">
+      <p class="q"><strong>I have a Pressbooks book or an LMS course</strong> I'd like to bring over to Docsify or Grav.</p>
+      <a class="a am" href="#site-tools">Pressbooks &amp; LMS Converters</a>
     </div>
     <div class="prow">
       <p class="q"><strong>I'd like to compare every Grav project,</strong> free or Premium Helios &ndash; on one map.</p>
@@ -350,7 +358,7 @@ Turn any Markdown file into a
   </section>
 
   <!-- ============ 5. PROJECT CARDS — Docsify-This, Starter Kits,
-       Open Reader, Course Hub, (Grav Converters) ============ -->
+       Open Reader, Course Hub, (Free Site Tools) ============ -->
   <section class="projects" id="projects">
     <h2 class="sr-only">Projects</h2>
 
@@ -556,15 +564,24 @@ Turn any Markdown file into a
 
     <p class="projects-foot"><a href="testimonials.html">See what educators and users are saying &rarr;</a></p>
 
-    <!-- Free Converters -- one box for the import tools, after the six project cards:
-         the two Grav converters, whose names stay
-         neutral (as on converters.hibbittsdesign.org) as they feed free and
-         Grav Premium Helios projects alike. -->
-    <div class="tools">
+    <!-- Free Site Tools -- one box for the four tools, after the six project cards, in the same order as
+         tools.hibbittsdesign.org: the Site Creator, the two converters, then the Bridge.
+         The converters' names stay neutral, as they feed free and Grav Premium Helios projects alike. -->
+    <div class="tools" id="site-tools">
       <div class="badge-row tools-badge"><span class="badge plain">Beta</span></div>
-      <h3>Free Converters</h3>
-      <p>Bring an existing course, book or guides into Docsify or Grav. These free tools handle the common cases well, but course and book content varies enough that the result is a strong starting point to review and finish by hand, not a guaranteed one&#8209;click migration. All three are ongoing beta projects &ndash; not finished products, and likely to stay that way. The Grav ones are also on the <a href="https://converters.hibbittsdesign.org/" class="tlink" target="_blank" rel="noopener">Grav Converters</a> page.</p>
+      <h3>Free Site Tools</h3>
+      <p>Start a new guide or course, bring an existing book or course into Docsify or Grav, or move guides and courses between them. The converters handle the common cases well, but book and course content varies enough that the result is a strong starting point to review and finish by hand, not a guaranteed one&#8209;click migration. All four are ongoing beta projects &ndash; not finished products, and likely to stay that way. They're also on the <a href="https://tools.hibbittsdesign.org/" class="tlink" target="_blank" rel="noopener">Docsify and Grav Site Tools</a> page.</p>
       <div class="tools-list">
+        <div class="tool">
+          <div class="tool-text">
+            <p class="tool-title">Docsify Site Creator</p>
+            <p class="tool-desc">Lays out a new guide, textbook or course as Markdown files from a few answers, with a live preview, for Docsify&#8209;This or a Docsify Starter Kit.</p>
+          </div>
+          <div class="links">
+            <a class="cta tk" href="https://docsify-site-creator.hibbittsdesign.org/" target="_blank" rel="noopener"><span class="arrow">&rarr;</span> Try it</a>
+            <a class="cta plain" href="https://github.com/paulhibbitts/docsify-site-creator" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
         <div class="tool">
           <div class="tool-text">
             <p class="tool-title">Pressbooks Converter</p>
