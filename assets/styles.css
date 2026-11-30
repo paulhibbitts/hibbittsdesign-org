@@ -666,6 +666,9 @@ a.badge:focus-visible{filter:brightness(0.94);}
   margin:0 0 14px;
 }
 .kit .links{gap:10px; margin-top:auto;}
+/* the "start one with the Site Creator" row below the three kits, set apart by a thin line */
+.kit-start{margin-top:24px; padding-top:20px; border-top:1px solid var(--line);}
+.kit-start p{max-width:60ch;}
 /* secondary "customized variation" demos, nested below the three core kits --
    deliberately lighter-weight than .kit-grid (mono eyebrow label instead of an
    h4, no star badge) and laid out as a single-row-per-demo list rather than a
@@ -774,6 +777,11 @@ a.badge:focus-visible{filter:brightness(0.94);}
 .tool:last-child{border-bottom:none; padding-bottom:0;}
 .tool-text{flex:1; min-width:0;}
 .tool .links{flex-shrink:0;}
+/* the featured tool (the Site Creator): a screenshot to the left of its text, framed like the project cards' */
+.tool-thumb{width:200px; flex-shrink:0; border:1px solid var(--line); line-height:0; overflow:hidden;}
+.tool-thumb img{display:block; width:100%; height:auto;}
+.tool-thumb a:hover img,
+.tool-thumb a:focus-visible img{filter:brightness(0.94);}
 .tool-title{
   font-family:var(--font-sans); font-size:1rem; font-weight:700;
   letter-spacing:-0.01em; margin:0 0 4px;
@@ -992,6 +1000,7 @@ footer .flinks a:focus-visible{color:var(--link);}
   .more{padding:20px;}
   .tools{padding:20px;}
   .tool{flex-direction:column; align-items:flex-start; gap:10px;}
+  .tool-thumb{width:100%; max-width:360px;}
   .prow{grid-template-columns:1fr; justify-items:start; gap:10px; padding:20px 24px;}
   .fmap{grid-template-columns:1fr 1fr; gap:24px 20px;}
 }
