@@ -190,11 +190,13 @@ a{color:inherit;}
   max-width:56ch;
 }
 /* the hero's two first-step buttons, between the lede and the jump links */
-.hero-ctas{margin:30px 0 0;}
-/* a little more noticeable than the other buttons, without shouting: both get a 2px Docsify green border,
-   and the first (the main action) a light green background, a touch stronger than --teal-soft */
-.hero-ctas .cta{border:2px solid var(--teal); padding:12px 17px;}   /* 1px less padding keeps the same size */
-.hero-ctas .cta.primary{background:color-mix(in srgb, var(--teal) 16%, var(--surface));}
+.hero-ctas{margin:30px 0 0; display:flex; flex-wrap:wrap; gap:14px 18px;}
+/* each button with a short line below it, saying what it's for */
+.hero-cta{display:flex; flex-direction:column; align-items:flex-start; gap:8px;}
+.hero-cta-note{margin:0; padding-left:2px; font-size:var(--text-min); color:var(--ink-faint); line-height:1.4;}
+/* a little more noticeable than the other buttons, without shouting: both get a 2px Docsify green border
+   and a light green background, a touch stronger than --teal-soft */
+.hero-ctas .cta{border:2px solid var(--teal); padding:12px 17px; background:color-mix(in srgb, var(--teal) 16%, var(--surface));}   /* 1px less padding keeps the same size */
 .hero-ctas .cta:hover,
 .hero-ctas .cta:focus-visible{background:color-mix(in srgb, var(--teal) 24%, var(--surface));}
 .jump-links{
