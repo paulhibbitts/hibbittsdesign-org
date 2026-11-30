@@ -488,6 +488,13 @@ a{color:inherit;}
 .ladder{margin:100px 0 0;}
 .ladder h2{font-size:2.15rem; margin-bottom:14px;}
 .ladder .lede{color:var(--ink-soft); max-width:62ch; margin:0 0 46px; font-size:1.2rem; line-height:1.6;}
+/* "never locked in": three short columns below the ladder's track – move in, between and out */
+.moves{display:grid; grid-template-columns:repeat(3,1fr); gap:20px 32px; margin:48px 0 0; padding-top:28px; border-top:1px solid var(--line);}
+.moves-lead{grid-column:1 / -1; margin:0; font-size:1.1rem; line-height:1.6; color:var(--ink-soft);}
+.moves-lead strong{color:var(--ink);}
+.move h3{font-size:1.05rem; margin:0 0 6px;}
+.move p{margin:0; font-size:var(--text-min); line-height:1.6; color:var(--ink-soft);}
+@media (max-width: 760px){ .moves{grid-template-columns:1fr;} }
 .track{
   display:grid;
   grid-template-columns:repeat(3,1fr);
