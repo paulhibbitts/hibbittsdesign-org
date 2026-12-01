@@ -15,6 +15,7 @@
      (Grav 2's brand). */
   --teal:var(--docsify);
   --teal-soft:var(--docsify-soft);
+  --teal-text:#2d7340;   /* the green a shade darker for small text, to clear WCAG AA (4.5:1) on white and the soft tints */
   --amber:var(--helios);
   --amber-soft:var(--helios-soft);
   --green:var(--helios);        /* free Grav skeletons — same family as --amber */
@@ -34,6 +35,7 @@
     --line:#2e3033;
     --purple-soft:#242427;
     --code-bg:#0e100c;
+    --teal-text:var(--docsify);   /* the dark-mode green already clears AA */
   }
 }
 *{box-sizing:border-box;}
@@ -542,7 +544,7 @@ a{color:inherit;}
 .stop .label a{text-decoration:underline; text-decoration-color:currentColor; text-underline-offset:2px; opacity:0.75;}
 .stop .label a:hover,
 .stop .label a:focus-visible{opacity:1;}
-.stop.tk .label{color:var(--teal);}
+.stop.tk .label{color:var(--teal-text);}
 .stop.am .label{color:var(--amber);}
 .stop h3{font-family:var(--font-sans); font-size:1.28rem; font-weight:700; letter-spacing:-0.01em; margin:0 0 8px; text-wrap:balance;}
 .stop p{font-size:var(--text-min); color:var(--ink-soft); margin:0; max-width:27ch; line-height:1.5;}
@@ -576,7 +578,7 @@ a{color:inherit;}
   border-bottom:1.5px solid currentColor;
   text-decoration:none;
 }
-.prow .a.tk{color:var(--teal);}
+.prow .a.tk{color:var(--teal-text);}
 .prow .a.am{color:var(--amber);}
 .prow a.a:hover,
 .prow a.a:focus-visible{filter:brightness(0.94);}
@@ -610,7 +612,7 @@ a{color:inherit;}
   display:inline-flex;
   align-self:flex-start;
 }
-.project.tk .project-tag{color:var(--teal);}
+.project.tk .project-tag{color:var(--teal-text);}
 .project.am .project-tag{color:var(--amber);}
 .project.green .project-tag{color:var(--green);}
 /* the full project cards on the cost-free Grav projects page sit right under its picker line, not 110px down */
@@ -631,7 +633,7 @@ a{color:inherit;}
   white-space:nowrap;
   text-decoration:none;
 }
-.badge.tk{background:var(--teal-soft); color:var(--teal);}
+.badge.tk{background:var(--teal-soft); color:var(--teal-text);}
 .badge.am{background:var(--amber-soft); color:var(--amber);}
 .badge.green{background:var(--green-soft); color:var(--green);}
 .badge.plain{background:var(--line); color:var(--ink-soft);}
