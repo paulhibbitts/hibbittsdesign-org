@@ -89,7 +89,7 @@ a{color:inherit;}
   text-decoration:none;
 }
 .brand-mark{height:22px; width:auto; display:block;}
-.brand strong{color:var(--ink); font-weight:700;}
+.brand strong{color:var(--ink-soft); font-weight:700;}   /* the same soft grey as the menu, as the HibbittsDesign.org mark is on the other sites */
 /* ".org" in regular weight, as in the HibbittsDesign.org graphic */
 .brand .hd-org{font-weight:400;}
 .brand:hover,
