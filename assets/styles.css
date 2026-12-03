@@ -90,6 +90,8 @@ a{color:inherit;}
 }
 .brand-mark{height:22px; width:auto; display:block;}
 .brand strong{color:var(--ink); font-weight:700;}
+/* ".org" in regular weight, as in the HibbittsDesign.org graphic */
+.brand .hd-org{font-weight:400;}
 .brand:hover,
 .brand:focus-visible{color:var(--link);}
 .brand:hover strong,
