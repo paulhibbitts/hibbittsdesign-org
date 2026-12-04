@@ -3,10 +3,11 @@
    are identical across hibbittsdesign.org, the converters, and
    the demo page.
 
-   This is a vendored copy, not a file loaded from one shared
-   origin — it's manually copied into each site's own assets/
-   folder and kept in sync by hand when edited (no build/sync
-   step). Load it BEFORE the site's own stylesheet so local
+   This is the only copy. The five Docsify and Grav Site Tools
+   link it from https://hibbittsdesign.org/assets/shared.css?v=N
+   (its fonts/ folder must stay beside it, and hibbittsdesign.org
+   lets other sites load those fonts). After changing it, bump N
+   on every page that links it. Load it BEFORE the site's own stylesheet so local
    rules can still override where a site needs something
    different.
    ============================================================ */
