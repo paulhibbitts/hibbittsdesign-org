@@ -695,7 +695,7 @@ a.badge:focus-visible{filter:brightness(0.94);}
   margin:0 0 14px;
 }
 .kit .links{gap:10px; margin-top:auto;}
-/* the "start one with the Site Creator" row below the three kits, set apart by a thin line */
+/* the "start one with the Site Starter" row below the three kits, set apart by a thin line */
 .kit-start{margin-top:24px; padding-top:20px; border-top:1px solid var(--line);}
 .kit-start p{max-width:60ch;}
 /* secondary "customized variation" demos, nested below the three core kits --
@@ -806,7 +806,7 @@ a.badge:focus-visible{filter:brightness(0.94);}
 .tool:last-child{border-bottom:none; padding-bottom:0;}
 .tool-text{flex:1; min-width:0;}
 .tool .links{flex-shrink:0;}
-/* the featured tool (the Site Creator): a screenshot to the left of its text, framed like the project cards' */
+/* the featured tool (the Site Starter): a screenshot to the left of its text, framed like the project cards' */
 .tool-thumb{width:200px; flex-shrink:0; border:1px solid var(--line); line-height:0; overflow:hidden;}
 .tool-thumb img{display:block; width:100%; height:auto;}
 .tool-thumb a:hover img,
