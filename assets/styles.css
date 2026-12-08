@@ -515,6 +515,41 @@ a{color:inherit;}
 .move h3{font-size:1.05rem; margin:0 0 6px;}
 .move p{margin:0; font-size:var(--text-min); line-height:1.6; color:var(--ink-soft);}
 @media (max-width: 760px){ .moves{grid-template-columns:1fr;} }
+/* "Your content moves with you" diagram (Systems-Oriented Design page): plain Markdown in the centre, content moving
+   in, between and out (stacks into one column on phones) */
+.mdmap{margin:32px 0 36px; font-family:var(--font-sans); color:var(--ink);}
+.mdmap-grid{display:grid; grid-template-columns:1fr 28px 1.25fr 28px 1fr; align-items:center;}
+.mdmap-label{margin:0 0 10px; font-family:var(--font-mono); font-size:var(--text-min); text-transform:uppercase; letter-spacing:0.02em; color:var(--ink-faint);}
+.mdmap-card{margin:0 0 12px; padding:14px 16px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-lg);}
+.mdmap-card h3{margin:0; font-size:var(--text-min); font-weight:700; line-height:1.35;}
+.mdmap p{line-height:1.45;}
+.mdmap-core .mdmap-label{letter-spacing:0;}
+.mdmap-card p{margin:4px 0 0; font-size:var(--text-min); line-height:1.45; color:var(--ink-soft);}
+.mdmap-arrow{text-align:center; font-family:var(--font-mono); font-size:1.2rem; color:var(--ink-faint);}
+.mdmap-dot{display:inline-block; width:9px; height:9px; margin-right:8px; border-radius:50%; vertical-align:1px;}
+.mdmap-core{padding:22px 14px; text-align:center; background:var(--purple-soft); border:1px solid var(--line); border-radius:var(--radius-xl);}
+.mdmap-core h3{margin:0 0 4px; font-size:1.4rem; font-weight:800;}
+.mdmap-core .mdmap-tag{margin:0 0 14px; font-size:var(--text-min); color:var(--ink-soft);}
+.mdmap-file{max-width:190px; margin:6px auto; padding:6px 10px; text-align:left; font-family:var(--font-mono); font-size:0.95rem; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius-sm);}
+.mdmap-file span{color:var(--ink-faint);}
+.mdmap-core .mdmap-foot{margin:14px 0 0; font-size:var(--text-min); font-weight:700;}
+.mdmap-docsify{background:var(--docsify-soft); border-color:transparent; margin-bottom:6px;}
+.mdmap-docsify p{color:var(--teal-text);}
+.mdmap-grav{background:var(--helios-soft); border-color:transparent; margin-bottom:0;}
+.mdmap-grav p{color:var(--helios);}
+.mdmap-between{display:flex; align-items:center; gap:8px; margin:2px 0 8px 12px; font-size:var(--text-min); color:var(--ink-soft);}
+.mdmap-between > span[aria-hidden]{font-size:1.3rem; color:var(--ink-faint);}
+.mdmap-out{display:grid; grid-template-columns:1fr 28px 1.25fr 28px 1fr;}
+.mdmap-out > div{grid-column:3; text-align:center;}
+.mdmap-out .mdmap-arrow{margin:6px 0;}
+.mdmap-out .mdmap-card{margin:0;}
+@media (max-width: 760px){
+  .mdmap-grid, .mdmap-out{grid-template-columns:1fr;}
+  .mdmap-out > div{grid-column:1;}
+  .mdmap-grid > .mdmap-arrow{margin:8px 0;}
+  .mdmap-grid > .mdmap-arrow::before{content:"↓";}
+  .mdmap-grid > .mdmap-arrow span{display:none;}
+}
 .track{
   display:grid;
   grid-template-columns:repeat(3,1fr);

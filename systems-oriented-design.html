@@ -49,7 +49,7 @@
      works fully offline once deployed. See the @font-face rules at the
      top of styles.css to swap in different fonts or weights. -->
 <link rel="stylesheet" href="assets/shared.css?v=1">
-<link rel="stylesheet" href="assets/styles.css?v=16">
+<link rel="stylesheet" href="assets/styles.css?v=17">
 </head>
 <body>
 
@@ -162,6 +162,41 @@
       <li>Content and the tools that hold it have different lifespans; treating them the same is a mistake that compounds over time.</li>
     </ul>
     <p>That last one is the thread running through everything else on this site: flat-file Markdown keeps content readable and portable no matter what happens to Grav, the theme, or any plugin built on top of it. Portability isn't a technical nicety &ndash; it's a statement about where ownership actually resides. The same thinking shaped how the plugin handles failure, too: if the premium Helios theme isn't installed, the site doesn't break &ndash; it falls back to a working state, surfaces a helpful admin message, and points toward the license manager. A well-architected system keeps complexity where it belongs, even when you're no longer thinking about it &ndash; the same honesty about limits that keeps Docsify-This from trying to be everything to everyone.</p>
+    <div class="mdmap" role="group" aria-label="Your content moves with you: plain Markdown in the centre, with content moving in, between and out">
+      <div class="mdmap-grid">
+        <div>
+          <p class="mdmap-label">Move in</p>
+          <div class="mdmap-card"><h3>A Pressbooks book</h3><p><a href="https://grav-pressbooks-converter.hibbittsdesign.org/" class="tlink">Pressbooks Converter</a></p></div>
+          <div class="mdmap-card"><h3>An LMS course</h3><p><a href="https://grav-common-cartridge-converter.hibbittsdesign.org/" class="tlink">Common Cartridge Converter</a></p></div>
+          <p class="mdmap-label" style="margin-top:18px">Start fresh</p>
+          <div class="mdmap-card" style="margin-bottom:0"><h3>A blank page</h3><p><a href="https://docsify-site-starter.hibbittsdesign.org/" class="tlink">Docsify Site Starter</a>, a <a href="docsify-starter-kits.html" class="tlink">Starter Kit</a> or a <a href="grav-projects-at-a-glance.html" class="tlink">Grav site</a></p></div>
+        </div>
+        <div class="mdmap-arrow" aria-hidden="true"><span>→</span></div>
+        <div class="mdmap-core">
+          <p class="mdmap-label">Your content. Your call.</p>
+          <h3>Your Markdown</h3>
+          <p class="mdmap-tag">Plain files you keep</p>
+          <div class="mdmap-file"><span>#</span> home.md</div>
+          <div class="mdmap-file"><span>#</span> module-01.md</div>
+          <div class="mdmap-file"><span>#</span> glossary.md</div>
+          <p class="mdmap-foot">Your content moves with you.</p>
+        </div>
+        <div class="mdmap-arrow" aria-hidden="true"><span>→</span></div>
+        <div>
+          <p class="mdmap-label">Publish your way</p>
+          <div class="mdmap-card mdmap-docsify"><h3><span class="mdmap-dot" style="background:var(--docsify)"></span>Docsify</h3><p><a href="docsify-this.html" class="tlink">Docsify-This</a> · <a href="docsify-starter-kits.html" class="tlink">Starter Kits</a></p></div>
+          <div class="mdmap-between"><span aria-hidden="true">⇅</span><span class="mdmap-between-text">Move between with the <a href="https://grav-docsify-bridge.hibbittsdesign.org/" class="tlink">Grav Docsify Bridge</a></span></div>
+          <div class="mdmap-card mdmap-grav"><h3><span class="mdmap-dot" style="background:var(--helios)"></span>Grav</h3><p><a href="grav-open-publishing-space.html" class="tlink">Open Publishing Space</a> · <a href="grav-open-course-space.html" class="tlink">Open Course Space</a> · <a href="grav-helios-open-reader.html" class="tlink">Helios</a></p></div>
+        </div>
+      </div>
+      <div class="mdmap-out">
+        <div>
+          <div class="mdmap-arrow" aria-hidden="true">↓</div>
+          <p class="mdmap-label">Move out</p>
+          <div class="mdmap-card"><h3>Any text editor or Markdown platform</h3><p>Standard Markdown</p></div>
+        </div>
+      </div>
+    </div>
 
     <p>Whether it's a course platform or a publishing tool, the pattern repeats: friction that keeps recurring is usually pointing at a structural problem, not an implementation one, and the most useful design work changes the relationships between things rather than polishing any one part in isolation. That's the thread connecting every open-source project on this site &ndash; see it in action across the <a href="https://hibbittsdesign.org/" class="tlink">projects</a> themselves, or read more about <a href="about.html" class="tlink">the person behind them</a>.</p>
   </section>
